@@ -1,0 +1,2 @@
+-- Seed data is loaded programmatically by DataSeeder.java on first backend startup.
+-- See README.md for test user credentials.

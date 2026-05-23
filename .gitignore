@@ -1,0 +1,31 @@
+# Backend
+backend/.gradle/
+backend/build/
+backend/bin/
+backend/out/
+backend/.idea/
+backend/*.iml
+backend/uploads/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Env
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Docker
+mysql_data/

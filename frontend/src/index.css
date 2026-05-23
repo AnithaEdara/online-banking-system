@@ -1,0 +1,7 @@
+@import "./styles/theme.css";
+@import "tailwindcss";
+
+@layer base {
+  * { border-color: var(--border-subtle); }
+  #root { min-height: 100vh; }
+}
